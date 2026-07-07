@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>FlareX — Pipeline Monitoring</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<nav class="topnav">
+  <div class="brand">
+    <span class="brand-mark">
+      <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M12.5 2C12.5 2 8 6.5 8 11a4 4 0 0 0 8 0c0-1.2-.5-2.2-1-3 .6 1.8-.2 2.8-1 3-1 .3-1.5-.5-1.2-1.3.6-1.6-.3-3.3-1.3-4.7C11 6.5 9.5 9 9.5 11.5A4.5 4.5 0 0 0 14 16a5 5 0 0 0 5-5c0-4.5-4.5-9-6.5-9Z" fill="currentColor"/>
+      </svg>
+    </span>
+    FlareX <span class="brand-sub">Industrial AI</span>
+  </div>
+  <div class="nav-links">
+    <a href="index.html">Dashboard</a>
+    <a href="pipeline.html" class="active">Pipeline Monitoring</a>
+    <a href="flaring.html">Gas Flaring</a>
+    <a href="maintenance.html">Maintenance</a>
+    <a href="report.html">AI Report</a>
+  </div>
+</nav>
+
+<main>
+  <div class="page-header">
+    <p class="eyebrow">Pipeline Monitoring</p>
+    <h1>Pipeline P-102</h1>
+    <p>Sensor fusion from corrosion probes and acoustic leak detectors along the P-102 segment.</p>
+  </div>
+
+  <div class="cols-2">
+    <div class="panel">
+      <div class="metric">
+        <div class="metric-head">
+          <span class="name">Pipeline Status</span>
+          <span class="pill bg-warn">Warning</span>
+        </div>
+      </div>
+
+      <div class="metric">
+        <div class="metric-head">
+          <span class="name">Corrosion Detection</span>
+          <span class="value tone-danger">85% risk</span>
+        </div>
+        <div class="bar-track"><div class="bar-fill fill-danger" data-width="85"></div></div>
+      </div>
+
+      <div class="metric">
+        <div class="metric-head">
+          <span class="name">Leak Probability</span>
+          <span class="value tone-warn">70%</span>
+        </div>
+        <div class="bar-track"><div class="bar-fill fill-warn" data-width="70"></div></div>
+      </div>
+
+      <button id="genRecoBtn" class="btn btn-primary" style="margin-top: 8px;">Generate AI Recommendation</button>
+
+      <div id="recoThinking" class="thinking">
+        <span class="spinner"></span> Analyzing sensor readings...
+      </div>
+
+      <div id="recoBox" class="reco-box">
+        <div class="reco-icon">
+          <svg viewBox="0 0 24 24" fill="none" width="18" height="18"><path d="M12 2 4 6v6c0 5 3.4 8.4 8 10 4.6-1.6 8-5 8-10V6l-8-4Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+        </div>
+        <div>
+          <div class="reco-label">AI Recommendation</div>
+          <div class="reco-text">High corrosion risk detected. Inspection recommended within 24 hours to prevent possible leakage.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <div class="metric-head" style="margin-bottom: 14px;">
+        <span class="name">Segment Details</span>
+      </div>
+      <ul class="report-list">
+        <li>Segment ID <span style="margin-left:auto; color:var(--text-dim);">P-102</span></li>
+        <li>Location <span style="margin-left:auto; color:var(--text-dim);">Zone 4, Station 2</span></li>
+        <li>Last Inspection <span style="margin-left:auto; color:var(--text-dim);">41 days ago</span></li>
+        <li>Sensor Nodes Online <span style="margin-left:auto; color:var(--text-dim);">18 / 18</span></li>
+      </ul>
+    </div>
+  </div>
+</main>
+
+<footer>FlareX Prototype — Simulated data for demonstration purposes only. Not a real AI system.</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>
